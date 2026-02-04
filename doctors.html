@@ -1,0 +1,471 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sbeity Medical Center</title>
+  <link rel="icon" href="logo2nobg.png" type="images">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+  <a href="home.html"><img src="logo2nobg.png" alt="Sbeity Care Logo"></a>
+  <span class="smc">
+        <span class="s">S</span>
+        <span class="m">M</span>
+        <span class="c">C</span>
+      </span>
+</div>
+
+
+      <nav class="nav" id="nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="service.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="app.html" class="btn">Book Appointment</a>
+        <button id="themeToggle" class="theme-toggle">🌙</button>
+      </nav>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </header>
+
+<!-- ================= DOCTORS HERO ================= -->
+<section class="doctors-hero">
+  <div class="container doctors-hero-content">
+    <h1>Meet Our Doctors</h1>
+    <p>
+      Our experienced medical team is dedicated to your health and well-being.
+    </p>
+  </div>
+</section>
+
+<!-- ================= DOCTORS FILTER ================= -->
+<section class="doctors-filter">
+  <div class="container">
+
+    <div class="filter-controls">
+      <!-- Search -->
+      <input 
+        type="text" 
+        id="searchDoctor" 
+        placeholder="Search doctor by name..."
+      >
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-specialty="all">All</button>
+        <button class="filter-btn" data-specialty="Neurology">Neurology</button>
+        <button class="filter-btn" data-specialty="Pediatrics">Pediatrics</button>
+        <button class="filter-btn" data-specialty="Dermatology">Dermatology</button>
+        <button class="filter-btn" data-specialty="Gynecology">Gynecology</button>
+        <button class="filter-btn" data-specialty="General Medicine">General Medicine</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= DOCTORS GRID ================= -->
+<section class="doctors-section">
+  <div class="container">
+    <div class="doctors-grid">
+
+      <!-- Doctor Card -->
+      <div 
+        class="doctor-card"
+        data-name="Dr. Olga Sbeity"
+        data-specialty="Gynecology"
+        data-experience="10+ years"
+        data-email="olga@sbeitymedical.com"
+        data-bio="Dr. Olga Sbeity is a gynecology specialist dedicated to women's health and advanced medical care."
+        data-image="dr olga.jpeg"
+      >
+        <span class="availability available">Available Today</span>
+        <img src="dr olga.jpeg" alt="Dr. Olga Sbeity">
+        <h3>Dr. Olga Sbeity</h3>
+        <div class="specialty-line">
+          <span class="icon">👩‍⚕️</span>
+          <span class="specialty">Gynecology</span>
+        </div>
+
+        <div class="rating">★★★★☆ <span>(4.8)</span></div>
+        <p class="experience">10+ years experience</p>
+        <p class="languages">🌍 Languages: Arabic, English, Russian</p>
+        <button class="btn view-profile">View Profile</button>
+      </div>
+
+      <!-- Doctor Card -->
+      <div 
+        class="doctor-card"
+        data-name="Dr. Wassel Sbeity"
+        data-specialty="Neurology"
+        data-experience="15+ years"
+        data-email="wassel@sbeitymedical.com"
+        data-bio="Dr. Wassel Sbeity specializes in neurology, diagnosing and treating complex nervous system disorders."
+        data-image="dr wassel.jpeg"
+      >
+        <span class="availability available">Available Today</span>
+        <img src="dr wassel.jpeg" alt="Dr. Wassel Sbeity">
+        <h3>Dr. Wassel Sbeity</h3>
+        <div class="specialty-line">
+          <span class="icon">🧠</span>
+          <span class="specialty">Neurology</span>
+        </div>
+        <div class="rating">★★★★★ <span>(5.0)</span></div>
+        <p class="experience">15+ years experience</p>
+        <p class="languages">🌍 Languages: Arabic, English, French</p>
+        <button class="btn view-profile">View Profile</button>
+      </div>
+
+      <!-- Doctor Card -->
+      <div 
+        class="doctor-card"
+        data-name="Dr. Roba Sbeity"
+        data-specialty="Pediatrics"
+        data-experience="8+ years"
+        data-email="roba@sbeitymedical.com"
+        data-bio="Dr. Roba Sbeity provides compassionate pediatric care focused on children's growth and well-being."
+        data-image="dr roba.jpeg"
+      >
+        <span class="availability available">Available Today</span>
+        <img src="dr roba.jpeg" alt="Dr. Roba Sbeity">
+        <h3>Dr. Roba Sbeity</h3>
+        <div class="specialty-line">
+          <span class="icon">🧒</span>
+          <span class="specialty">Pediatrics</span>
+        </div>
+        <div class="rating">★★★★☆ <span>(4.7)</span></div>
+        <p class="experience">8+ years experience</p>
+        <p class="languages">🌍 Languages: Arabic, English</p>
+        <button class="btn view-profile">View Profile</button>
+      </div>
+
+      <!-- Doctor Card -->
+      <div 
+        class="doctor-card"
+        data-name="Dr. Fatima Sbeity"
+        data-specialty="Dermatology"
+        data-experience="12+ years"
+        data-email="fatima@sbeitymedical.com"
+        data-bio="Dr. Fatima Sbeity is a dermatology expert offering advanced skin treatments and cosmetic care."
+        data-image="dr fatima.jpeg"
+      >
+        <span class="availability available">Available Today</span>
+        <img src="dr fatima.jpeg" alt="Dr. Fatima Sbeity">
+        <h3>Dr. Fatima Sbeity</h3>
+        <div class="specialty-line">
+          <span class="icon">🧴</span>
+          <span class="specialty">Dermatology</span>
+        </div>
+        <div class="rating">★★★★★ <span>(4.9)</span></div>
+        <p class="experience">12+ years experience</p>
+        <p class="languages">🌍 Languages: Arabic, English</p>
+        <button class="btn view-profile">View Profile</button>
+      </div>
+
+      <!-- Doctor Card -->
+      <div 
+        class="doctor-card"
+        data-name="Dr. Mohsen Sbeity"
+        data-specialty="General Medicine"
+        data-experience="6+ years"
+        data-email="mohsen@sbeitymedical.com"
+        data-bio="Dr. Mohsen Sbeity provides comprehensive general medical care with a patient-centered approach."
+        data-image="dr mohsen.jpeg"
+      >
+        <span class="availability available">Available Today</span>
+        <img src="dr mohsen.jpeg" alt="Dr. Mohsen Sbeity">
+        <h3>Dr. Mohsen Sbeity</h3>
+        <div class="specialty-line">
+          <span class="icon">🏥</span>
+          <span class="specialty">General Medicine</span>
+        </div>
+        <div class="rating">★★★★☆ <span>(4.7)</span></div>
+        <p class="experience">6+ years experience</p>
+        <p class="languages">🌍 Languages: Arabic, English</p>
+        <button class="btn view-profile">View Profile</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ================= DOCTOR PROFILE MODAL ================= -->
+<div class="doctor-modal" id="doctorModal">
+  <div class="modal-overlay"></div>
+
+  <div class="modal-content">
+    <button class="close-modal">&times;</button>
+
+    <img id="modalImage" src="" alt="Doctor Photo">
+    <h2 id="modalName"></h2>
+    <h4 id="modalSpecialty"></h4>
+
+    <p id="modalBio"></p>
+
+    <ul class="modal-info">
+      <li><strong>Experience:</strong> <span id="modalExperience"></span></li>
+      <li><strong>Email:</strong> <span id="modalEmail"></span></li>
+    </ul>
+
+    <button class="btn">Book Appointment</button>
+  </div>
+</div>
+
+
+<!-- ================= CTA SECTION ================= -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Ready to consult one of our specialists?</h2>
+      <p>
+        Our experienced medical team is here to provide you with the best care.
+        Book your appointment today.
+      </p>
+      <a href="app.html" class="btn cta-btn">Book Appointment</a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+  
+ <!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-gradient"></div> 
+
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <a href="home.html"><img src="logo2nobg.png" alt="Sbeity Care Logo" class="footer-logo"></a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>📍 Kafarsir River Road, Beirut, Lebanon</p>
+      <p>📞 +961 70 123 456</p>
+      <p>✉️ info@sbeitycare.com</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="app.html">Book Appointment</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145802.png" alt="Facebook" class="social-icon">
+      </a>
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="social-icon">
+      </a>
+      <a href="https://www.linkedin.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="social-icon">
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Sbeity Medical Center. All Rights Reserved.</p>
+  </div>
+
+  <button id="scrollTopBtn" title="Go to top">⏫</button>
+</footer>
+
+
+ <!-- JS -->
+  <script>
+    // Mobile menu toggle
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("active");
+});
+// Dark / Light mode toggle
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+
+  if (document.body.classList.contains("dark")) {
+    themeToggle.textContent = "☀️";
+    localStorage.setItem("theme", "dark");
+  } else {
+    themeToggle.textContent = "🌙";
+    localStorage.setItem("theme", "light");
+  }
+});
+
+// Load saved theme
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+  themeToggle.textContent = "☀️";
+}
+
+//Back to Top
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+window.onscroll = function() {
+  if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+    scrollTopBtn.style.display = "block";
+  } else {
+    scrollTopBtn.style.display = "none";
+  }
+};
+
+scrollTopBtn.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Doctors hero fade-in
+const doctorsHero = document.querySelector('.doctors-hero-content');
+
+if (doctorsHero) {
+  doctorsHero.style.opacity = 0;
+  doctorsHero.style.transform = "translateY(30px)";
+  doctorsHero.style.transition = "all 0.8s ease-in-out";
+
+  window.addEventListener('load', () => {
+    doctorsHero.style.opacity = 1;
+    doctorsHero.style.transform = "translateY(0)";
+  });
+}
+
+// Doctors Filter & Search
+const searchInput = document.getElementById('searchDoctor');
+const filterButtons = document.querySelectorAll('.filter-btn');
+const doctorCards = document.querySelectorAll('.doctor-card');
+
+function filterDoctors() {
+  const searchValue = searchInput.value.toLowerCase();
+  const activeFilter = document.querySelector('.filter-btn.active').dataset.specialty;
+
+  doctorCards.forEach(card => {
+    const name = card.dataset.name.toLowerCase();
+    const specialty = card.dataset.specialty;
+
+    const matchesSearch = name.includes(searchValue);
+    const matchesFilter = activeFilter === 'all' || specialty === activeFilter;
+
+    if (matchesSearch && matchesFilter) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// Search event
+searchInput.addEventListener('input', filterDoctors);
+
+// Filter button event
+filterButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    filterDoctors();
+  });
+});
+
+// Doctor Profile Modal
+const modal = document.getElementById('doctorModal');
+const closeModal = document.querySelector('.close-modal');
+const overlay = document.querySelector('.modal-overlay');
+
+const modalImage = document.getElementById('modalImage');
+const modalName = document.getElementById('modalName');
+const modalSpecialty = document.getElementById('modalSpecialty');
+const modalExperience = document.getElementById('modalExperience');
+const modalEmail = document.getElementById('modalEmail');
+const modalBio = document.getElementById('modalBio');
+
+document.querySelectorAll('.view-profile').forEach(button => {
+  button.addEventListener('click', () => {
+    const card = button.closest('.doctor-card');
+
+    modalImage.src = card.dataset.image;
+    modalName.textContent = card.dataset.name;
+    modalSpecialty.textContent = card.dataset.specialty;
+    modalExperience.textContent = card.dataset.experience;
+    modalEmail.textContent = card.dataset.email;
+    modalBio.textContent = card.dataset.bio;
+
+    modal.classList.add('active');
+  });
+});
+
+// Close modal
+[closeModal, overlay].forEach(el => {
+  el.addEventListener('click', () => {
+    modal.classList.remove('active');
+  });
+});
+// Example JS: Dynamic availability
+document.querySelectorAll('.doctor-card').forEach(card => {
+  // Simulate availability dynamically (true/false)
+  const isAvailable = Math.random() < 0.7; // 70% chance available
+
+  const badge = card.querySelector('.availability');
+  if (isAvailable) {
+    badge.textContent = "Available Today";
+    badge.classList.add('available');
+  } else {
+    badge.textContent = "Unavailable";
+    badge.classList.remove('available');
+    badge.style.background = '#f87171'; // red for unavailable
+  }
+});
+
+// Interactive rating
+document.querySelectorAll('.rating').forEach(rating => {
+  const stars = rating.querySelectorAll('.star');
+  const ratingValue = rating.querySelector('.rating-value');
+
+  stars.forEach(star => {
+    star.addEventListener('mouseenter', () => {
+      stars.forEach(s => s.classList.remove('hover'));
+      for (let i = 0; i < star.dataset.value; i++) {
+        stars[i].classList.add('hover');
+      }
+    });
+
+    star.addEventListener('mouseleave', () => {
+      stars.forEach(s => s.classList.remove('hover'));
+    });
+
+    star.addEventListener('click', () => {
+      const val = star.dataset.value;
+      stars.forEach((s, idx) => s.classList.toggle('selected', idx < val));
+      ratingValue.textContent = `(${val}.0)`; // simple demo
+    });
+  });
+});
+
+  </script>
+
+</body>
+</html>

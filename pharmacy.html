@@ -1,0 +1,390 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sbeity Medical Center</title>
+  <link rel="icon" href="logo2nobg.png" type="images">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+  <a href="home.html"><img src="logo2nobg.png" alt="Sbeity Care Logo"></a>
+  <span class="smc">
+        <span class="s">S</span>
+        <span class="m">M</span>
+        <span class="c">C</span>
+      </span>
+</div>
+
+
+      <nav class="nav" id="nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="service.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="app.html" class="btn">Book Appointment</a>
+        <button id="themeToggle" class="theme-toggle">🌙</button>
+      </nav>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </header>
+ 
+  <!-- ================= PHARMACY HERO ================= -->
+<section class="services-hero">
+  <div class="container text-center">
+    <h1>In-House Pharmacy 💊</h1>
+    <p>
+      Our on-site pharmacy provides safe, reliable medications with professional
+      guidance from licensed pharmacists.
+    </p>
+  </div>
+</section>
+
+<!-- ================= PHARMACY SERVICES ================= -->
+<section class="services-section">
+  <div class="container">
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">💊</div>
+        <h3>Prescription Medications</h3>
+        <p>Accurate dispensing of doctor-prescribed medicines.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🧴</div>
+        <h3>Over-the-Counter Medicines</h3>
+        <p>Trusted remedies for everyday health needs.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🩺</div>
+        <h3>Medical Supplies</h3>
+        <p>Blood pressure monitors, thermometers, and essentials.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">👶</div>
+        <h3>Baby & Mother Care</h3>
+        <p>Safe products for infants and maternal health.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">💄</div>
+        <h3>Dermocosmetics & Skincare</h3>
+        <p>Medical-grade skincare recommended by professionals.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🧠</div>
+        <h3>Chronic Disease Medication</h3>
+        <p>Long-term treatment plans with pharmacist follow-up.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRESCRIPTION UPLOAD ================= -->
+<section class="services-section">
+  <div class="container">
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">📄</div>
+        <h3>Upload Prescription</h3>
+        <p>
+          Upload your prescription (JPG, PNG, PDF).
+          Our pharmacist will prepare your medication in advance.
+        </p>
+        <br>
+              <button class="btn" onclick="openPrescriptionModal()">Upload Prescription</button>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= PHARMACIST CONSULTATION ================= -->
+<section class="services-section">
+  <div class="container">
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">👨‍⚕️</div>
+        <h3>Pharmacist Consultation</h3>
+        <p>
+          Speak directly with our licensed pharmacist for safe medication use,
+          dosage guidance, drug interactions, and side effects.
+        </p>
+        <br>
+         <button class="btn" onclick="openPharmacyAppointment()">Book Pharmacy Appointment</button>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PHARMACY HOURS ================= -->
+<section class="services-section">
+  <div class="container">
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">⏰</div>
+        <h3>Operating Hours</h3>
+        <p>
+          Monday – Friday: 9:00 AM – 6:00 PM<br>
+          Saturday: 9:00 AM – 2:00 PM<br>
+          <strong>Emergency Support Available</strong>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= INSURANCE & PAYMENT ================= -->
+<section class="services-section">
+  <div class="container">
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">💳</div>
+        <h3>Insurance & Payments</h3>
+        <p>
+          Accepted insurance providers available.<br>
+          Payment methods:
+          Cash • Card • Insurance
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <!-- ================= PRESCRIPTION MODAL ================= -->
+<div class="donation-modal" id="prescriptionModal">
+  <div class="donation-modal-content">
+
+    <span class="close-modal" onclick="closePrescriptionModal()">×</span>
+
+    <h2>Upload Prescription</h2>
+
+    <form id="prescriptionForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="file" accept=".jpg,.png,.pdf" required>
+
+      <button type="submit" class="btn submit-btn">Submit Prescription</button>
+    </form>
+
+  </div>
+</div>
+
+
+<!-- ================= PHARMACY APPOINTMENT MODAL ================= -->
+<div class="donation-modal" id="pharmacyAppointmentModal">
+  <div class="donation-modal-content">
+
+    <span class="close-modal" onclick="closePharmacyAppointment()">×</span>
+
+    <h2>Pharmacy Appointment</h2>
+
+    <form id="pharmacyAppointmentForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="date" required>
+      <select required>
+        <option value="">Reason for Visit</option>
+        <option>Medication Consultation</option>
+        <option>Prescription Refill</option>
+        <option>Chronic Medication Follow-up</option>
+      </select>
+
+      <button type="submit" class="btn submit-btn">Book Appointment</button>
+    </form>
+
+  </div>
+</div>
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-gradient"></div> 
+
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <a href="home.html"><img src="logo2nobg.png" alt="Sbeity Care Logo" class="footer-logo"></a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>📍 Kafarsir River Road, Beirut, Lebanon</p>
+      <p>📞 +961 70 123 456</p>
+      <p>✉️ info@sbeitycare.com</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="app.html">Book Appointment</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145802.png" alt="Facebook" class="social-icon">
+      </a>
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="social-icon">
+      </a>
+      <a href="https://www.linkedin.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="social-icon">
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Sbeity Medical Center. All Rights Reserved.</p>
+  </div>
+
+  <button id="scrollTopBtn" title="Go to top">⏫</button>
+</footer>
+
+
+ <!-- JS -->
+  <script>
+    // Mobile menu toggle
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("active");
+});
+// Dark / Light mode toggle
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+
+  if (document.body.classList.contains("dark")) {
+    themeToggle.textContent = "☀️";
+    localStorage.setItem("theme", "dark");
+  } else {
+    themeToggle.textContent = "🌙";
+    localStorage.setItem("theme", "light");
+  }
+});
+
+// Load saved theme
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+  themeToggle.textContent = "☀️";
+}
+
+//Back to Top
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+window.onscroll = function() {
+  if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+    scrollTopBtn.style.display = "block";
+  } else {
+    scrollTopBtn.style.display = "none";
+  }
+};
+
+scrollTopBtn.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+function consultPharmacist() {
+  alert("Our pharmacist will contact you shortly.");
+}
+
+function openPrescriptionModal() {
+  document.getElementById("prescriptionModal").style.display = "flex";
+}
+
+function closePrescriptionModal() {
+  document.getElementById("prescriptionModal").style.display = "none";
+}
+function openPharmacyAppointment() {
+  document.getElementById("pharmacyAppointmentModal").style.display = "flex";
+}
+
+function closePharmacyAppointment() {
+  document.getElementById("pharmacyAppointmentModal").style.display = "none";
+}
+
+const today = new Date().getDay(); // Sunday = 0
+document.querySelectorAll(".hours-list li").forEach(day => {
+  if (parseInt(day.dataset.day) === today) {
+    day.classList.add("today");
+  }
+});
+
+
+// Prescription success
+document.getElementById("prescriptionForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  closePrescriptionModal();
+  document.getElementById("successModal").style.display = "flex";
+  launchConfetti();
+  this.reset();
+});
+
+// Pharmacy appointment success
+document.getElementById("pharmacyAppointmentForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  closePharmacyAppointment();
+  document.getElementById("successModal").style.display = "flex";
+  launchConfetti();
+  this.reset();
+});
+
+</script>
+
+</body>
+</html>

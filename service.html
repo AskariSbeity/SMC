@@ -1,0 +1,410 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sbeity Medical Center</title>
+  <link rel="icon" href="logo2nobg.png" type="images">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+  <a href="home.html"><img src="logo2nobg.png" alt="Sbeity Care Logo"></a>
+  <span class="smc">
+        <span class="s">S</span>
+        <span class="m">M</span>
+        <span class="c">C</span>
+      </span>
+</div>
+
+
+      <nav class="nav" id="nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="service.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="app.html" class="btn">Book Appointment</a>
+        <button id="themeToggle" class="theme-toggle">🌙</button>
+      </nav>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </header>
+
+<!-- ================= HERO / INTRO ================= -->
+<section class="services-hero">
+  <div class="container text-center">
+    <h1>Our Medical Services</h1>
+    <p>Providing comprehensive care for all your health needs.</p>
+  </div>
+</section>
+
+ 
+<!-- ================= SERVICES GRID ================= -->
+  <section class="services-section">
+    <div class="container">
+      <div class="services-grid">
+
+        <!-- Service Card -->
+        <div class="service-card">
+          <img src="clinic1.jpeg" alt="Gynecology Service">
+          <h3>Gynecology</h3>
+          <p>Comprehensive care for women, including prenatal, reproductive health, and preventive screenings.</p>
+        </div>
+
+        <!-- Service Card -->
+        <div class="service-card">
+          <img src="clinic4.jpeg" alt="Neurology Service">
+          <h3>Neurology</h3>
+          <p>Expert diagnosis and treatment of nervous system disorders and neurological conditions.</p>
+        </div>
+
+        <!-- Service Card -->
+        <div class="service-card">
+          <img src="clinic2.jpeg" alt="Pediatrics Service">
+          <h3>Pediatrics</h3>
+          <p>Specialized medical care for children, ensuring healthy growth and development.</p>
+        </div>
+
+        <!-- Service Card -->
+        <div class="service-card">
+          <img src="clinic3.jpeg" alt="Dermatology Service">
+          <h3>Dermatology</h3>
+          <p>Advanced skin care treatments, cosmetic procedures, and management of skin conditions.</p>
+        </div>
+
+        <!-- Service Card -->
+        <div class="service-card">
+          <img src="mri.jpeg" alt="General Medicine Service">
+          <h3>General Medicine</h3>
+          <p>Comprehensive healthcare services for adults and families, addressing all general health concerns.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DONATION SECTION ================= -->
+<section class="donation-section">
+  <div class="container">
+<h2 class="section-title">Help A Patient </h2>
+    <div class="donation-grid">
+
+      <!-- Blood Donation -->
+      <div class="donation-card">
+        <div class="donation-icon">🩸</div>
+        <h3>Blood Donation</h3>
+        <p>
+          Your blood donation can save lives. Help patients in urgent need and
+          support our community.
+        </p>
+        <button class="btn donation-btn" onclick="openBloodForm()">Donate Blood</button>
+      </div>
+
+      <!-- Money Donation -->
+      <div class="donation-card">
+        <div class="donation-icon">💙</div>
+        <h3>Financial Donation</h3>
+        <p>
+          Support our medical services, equipment, and patients who need
+          financial assistance.
+        </p>
+        <button class="btn donation-btn" onclick="openMoneyForm()">Donate Money</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= DONATION MODAL ================= -->
+<div class="donation-modal" id="donationModal">
+  <div class="donation-modal-content">
+
+    <span class="close-modal" onclick="closeDonationModal()">×</span>
+
+    <h2 id="modalTitle">Donation Form</h2>
+
+    <form id="donationForm">
+
+      <!-- Common Fields -->
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+
+      <!-- Blood Donation Fields -->
+      <div id="bloodFields" class="hidden">
+        <select required>
+          <option value="">Select Blood Type</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>AB+</option>
+          <option>AB-</option>
+          <option>O+</option>
+          <option>O-</option>
+        </select>
+
+        <input type="number" placeholder="Age" min="18" max="65" required>
+        <input type="text" placeholder="Any medical conditions? (Optional)">
+      </div>
+
+      <!-- Money Donation Fields -->
+      <div id="moneyFields" class="hidden">
+        <input type="number" placeholder="Donation Amount ($)" min="1" required>
+        <select required>
+          <option value="">Payment Method</option>
+          <option>Credit Card</option>
+          <option>Bank Transfer</option>
+          <option>Cash</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn submit-btn">Submit Donation</button>
+    </form>
+
+  </div>
+</div>
+
+<!-- ================= SUCCESS POPUP ================= -->
+<div class="success-modal" id="successModal">
+  <div class="success-content">
+    <div class="success-icon">
+  <svg viewBox="0 0 52 52" class="checkmark">
+    <circle cx="26" cy="26" r="25" fill="none"/>
+    <path fill="none" d="M14 27l7 7 17-17"/>
+  </svg>
+</div>
+
+    <h2>Donation Appointment Successful</h2>
+    <p>
+      Thank you for your generosity.  
+      Our team will contact you shortly to confirm the details.
+    </p>
+    <button class="btn success-btn" onclick="closeSuccessModal()">Done</button>
+  </div>
+</div>
+
+
+<!-- Pharmacy Service Card -->
+<div class="service-card pharmacy-card" onclick="goToPharmacy()">
+  <img src="pharmacy.avif" alt="Pharmacy Service">
+  <h3>Pharmacy</h3>
+  <p>
+    In-house pharmacy providing prescription medicines, medical supplies,
+    and professional pharmacist consultation.
+  </p>
+  <span class="pharmacy-btn">Visit Pharmacy →</span>
+</div>
+
+
+
+<!-- ================= CTA SECTION ================= -->
+<section class="cta-section">
+  <div class="container text-center">
+    <h2>Ready to book a consultation?</h2>
+    <p>Our medical experts are here to provide the care you deserve.</p>
+    <a href="app.html" class="btn cta-btn">Book Appointment</a>
+  </div>
+</section>
+
+
+  
+ <!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-gradient"></div> 
+
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <a href="home.html"><img src="logo2nobg.png" alt="Sbeity Care Logo" class="footer-logo"></a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>📍 Kafarsir River Road, Beirut, Lebanon</p>
+      <p>📞 +961 70 123 456</p>
+      <p>✉️ info@sbeitycare.com</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="app.html">Book Appointment</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145802.png" alt="Facebook" class="social-icon">
+      </a>
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="social-icon">
+      </a>
+      <a href="https://www.linkedin.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="social-icon">
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Sbeity Medical Center. All Rights Reserved.</p>
+  </div>
+
+  <button id="scrollTopBtn" title="Go to top">⏫</button>
+</footer>
+
+
+ <!-- JS -->
+  <script>
+    // Mobile menu toggle
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("active");
+});
+// Dark / Light mode toggle
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+
+  if (document.body.classList.contains("dark")) {
+    themeToggle.textContent = "☀️";
+    localStorage.setItem("theme", "dark");
+  } else {
+    themeToggle.textContent = "🌙";
+    localStorage.setItem("theme", "light");
+  }
+});
+
+// Load saved theme
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+  themeToggle.textContent = "☀️";
+}
+
+//Back to Top
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+window.onscroll = function() {
+  if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+    scrollTopBtn.style.display = "block";
+  } else {
+    scrollTopBtn.style.display = "none";
+  }
+};
+
+scrollTopBtn.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Fade in service cards
+const serviceCards = document.querySelectorAll('.service-card');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+// Open donation modal
+function openBloodForm() {
+  document.getElementById("donationModal").style.display = "flex";
+  document.getElementById("modalTitle").innerText = "Blood Donation Form";
+  document.getElementById("bloodFields").classList.remove("hidden");
+  document.getElementById("moneyFields").classList.add("hidden");
+}
+
+function openMoneyForm() {
+  document.getElementById("donationModal").style.display = "flex";
+  document.getElementById("modalTitle").innerText = "Financial Donation Form";
+  document.getElementById("moneyFields").classList.remove("hidden");
+  document.getElementById("bloodFields").classList.add("hidden");
+}
+
+// Close modal
+function closeDonationModal() {
+  document.getElementById("donationModal").style.display = "none";
+}
+
+// Close when clicking outside
+window.addEventListener("click", function (e) {
+  const modal = document.getElementById("donationModal");
+  if (e.target === modal) {
+    closeDonationModal();
+  }
+});
+
+// Handle donation form submit
+document.getElementById("donationForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  // Close donation form
+  closeDonationModal();
+
+  // Show success message
+  document.getElementById("successModal").style.display = "flex";
+
+  // Reset form
+  this.reset();
+});
+
+// Close success popup
+function closeSuccessModal() {
+  document.getElementById("successModal").style.display = "none";
+}
+
+// Confetti generator
+function launchConfetti() {
+  for (let i = 0; i < 60; i++) {
+    const confetti = document.createElement("div");
+    confetti.className = "confetti";
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.background =
+      ["#2aa7ff", "#2ecc71", "#ffffff"][Math.floor(Math.random() * 3)];
+    confetti.style.animationDuration = Math.random() * 2 + 2 + "s";
+    document.body.appendChild(confetti);
+
+    setTimeout(() => confetti.remove(), 3000);
+  }
+}
+
+// Modify donation submit handler
+document.getElementById("donationForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  closeDonationModal();
+  document.getElementById("successModal").style.display = "flex";
+
+  launchConfetti();
+  this.reset();
+});
+
+function goToPharmacy() {
+  window.location.href = "pharmacy.html";
+}
+
+
+  </script>
+
+
+
+</body>
+</html>
